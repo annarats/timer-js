@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Timer Demo</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="timer">
+        <div class="timer__block">
+            <span id="days">00</span>
+            <span class="label">Days</span>
+        </div>
+        <div class="timer__block">
+            <span id="hours">00</span>
+            <span class="label">Hours</span>
+        </div>
+        <div class="timer__block">
+            <span id="minutes">00</span>
+            <span class="label">Minutes</span>
+        </div>
+        <div class="timer__block">
+            <span id="seconds">00</span>
+            <span class="label">Seconds</span>
+        </div>
+    </div>
+
+    <script type="module">
+        import { initTimer } from '../src/timer.js';
+
+        initTimer({
+            selector: '.timer',
+            deadline: '2026-10-10'
+        });
+    </script>
+
+</body>
+</html>
